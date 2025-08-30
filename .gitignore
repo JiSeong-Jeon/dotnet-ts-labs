@@ -1,0 +1,21 @@
+# dotnet
+bin/
+obj/
+*.user
+*.suo
+.vs/
+TestResults/
+*.nupkg
+*.snupkg
+
+# node
+node_modules/
+dist/
+build/
+*.log
+coverage/
+
+# os/editor
+.DS_Store
+Thumbs.db
+.vscode/.history

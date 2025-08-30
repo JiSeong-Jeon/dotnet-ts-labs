@@ -1,0 +1,20 @@
+{
+  "name": "your-repo",
+  "private": true,
+  "workspaces": [
+    "ui/electron/packages/*"
+  ],
+  "engines": { "node": ">=18", "npm": ">=9" },
+  "scripts": {
+    "build": "npm run -w @app/shared build && npm run -w @app/main build && npm run -w @app/renderer build",
+    "lint": "npm -ws run lint",
+    "fmt": "npm -ws run fmt",
+    "dev:electron": "npm-run-all -p dev:renderer dev:main",
+    "dev:renderer": "npm run -w @app/renderer dev",
+    "dev:main": "npm run -w @app/main start",
+    "proto:gen": "node tools/proto-gen.mjs && npm run -w @app/shared build"
+  },
+  "devDependencies": {
+    "npm-run-all": "^4.1.5"
+  }
+}

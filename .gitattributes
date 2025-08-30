@@ -1,0 +1,4 @@
+* text=auto eol=lf
+*.sln merge=union
+*.cs diff=csharp
+*.proto linguist-language=Protocol Buffer
